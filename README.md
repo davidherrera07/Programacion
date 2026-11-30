@@ -93,7 +93,11 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 
 
 
+## Tema 7 - MATRICES UNIDIMENSIONALES 👾
 
+| Ejercicios |  Descripción  |
+|-----------:|---------------|
+| [BibliotecaMatematica.java](/tema6/BibliotecaMatematica.java) | Crea una biblioteca de funciones matemáticas que contenga los siguientes métodos |
 
 
 
