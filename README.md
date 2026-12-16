@@ -105,7 +105,7 @@ Este repositorio incluye actividades llevadas a cabo en el módulo de programaci
 
 | Ejercicios |  Descripción  |
 |-----------:|---------------|
-| [AnalizadorNumeros.java](/tema6/AnalizadorNumeros.java) | Práctica 1º Trimestre |
+| [AnalizadorNumeros.java](/practicas/AnalizadorNumeros.java) | Práctica 1º Trimestre |
 
 
 
